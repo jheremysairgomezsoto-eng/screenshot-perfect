@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Public forms (orders, quote requests, complaints) save through `createServerFn` in `src/lib/leads.functions.ts` with the admin client; no table grants anything to `anon`. Why: visitors may only submit, never read.
+- Prices and totals come from `src/lib/catalog.ts` and are recomputed on the server; never trust amounts sent by the browser. Why: one source of truth for business rules.
+- The admin panel reads with the signed-in user's browser client; access is enforced by RLS policies using `has_role(uid, 'admin')`. Why: the UI guard is not a security boundary.
+- Business data not yet provided lives in `src/lib/site.ts` as `[POR CONFIRMAR]`/`null`; product photos are set via `photoUrl` in the catalog, otherwise a labelled `PhotoSlot` renders. Why: the owner forbids invented content.
+- Brand colors are tokens in `src/styles.css`; cream sections use the `.theme-cream` class to remap tokens. Flavor colors are used only on their own product.
+- GA4 events go through `src/lib/analytics.ts`.

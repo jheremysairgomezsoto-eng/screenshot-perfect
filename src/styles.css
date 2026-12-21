@@ -72,78 +72,93 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-carbon: var(--carbon);
+  --color-cream: var(--cream);
+  --color-gold: var(--gold);
+  --color-wood: var(--wood);
+  --color-flavor-tradicional: var(--flavor-tradicional);
+  --color-flavor-charapita: var(--flavor-charapita);
+  --color-flavor-maracuya: var(--flavor-maracuya);
+  --color-whatsapp: var(--whatsapp);
+
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-slab: "Roboto Slab", ui-serif, Georgia, serif;
+  --font-script: "Caveat Brush", "Archivo", cursive;
+  --shadow-ember: var(--shadow-ember);
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --radius: 1rem;
+
+  /* Marca UCHU BATA */
+  --carbon: oklch(0.168 0.007 34.3); /* #120E0D */
+  --cream: oklch(0.955 0.018 78.2); /* #F7EFE3 */
+  --gold: oklch(0.784 0.145 83.2); /* #E5AF35 */
+  --wood: oklch(0.359 0.087 35); /* #62291B */
+  --flavor-tradicional: oklch(0.553 0.215 23.1); /* #D3152F */
+  --flavor-charapita: oklch(0.629 0.218 34.6); /* #EF400D */
+  --flavor-maracuya: var(--gold);
+  --whatsapp: oklch(0.72 0.19 150);
+
+  color-scheme: dark;
+  --background: var(--carbon);
+  --foreground: var(--cream);
+  --card: oklch(0.215 0.012 35);
+  --card-foreground: var(--cream);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --primary: var(--gold);
+  --primary-foreground: var(--carbon);
+  --secondary: oklch(0.26 0.02 35);
+  --secondary-foreground: var(--cream);
+  --muted: oklch(0.235 0.014 35);
+  --muted-foreground: oklch(0.8 0.022 78);
+  --accent: oklch(0.29 0.035 35);
+  --accent-foreground: var(--cream);
+  --destructive: oklch(0.74 0.16 25);
+  --destructive-foreground: var(--carbon);
+  --border: var(--wood);
+  --input: oklch(0.52 0.07 40);
+  --ring: var(--gold);
+  --chart-1: var(--gold);
+  --chart-2: var(--flavor-charapita);
+  --chart-3: var(--flavor-tradicional);
+  --chart-4: var(--wood);
+  --chart-5: var(--cream);
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--cream);
+  --sidebar-primary: var(--gold);
+  --sidebar-primary-foreground: var(--carbon);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--cream);
+  --sidebar-border: var(--wood);
+  --sidebar-ring: var(--gold);
+
+  --shadow-ember: 0 24px 60px -24px color-mix(in oklab, var(--flavor-charapita) 45%, transparent);
 }
 
-.dark {
-  color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: var(--card);
-  --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+/* Secciones claras (crema): redefine los tokens para que todo lo de adentro se adapte. */
+.theme-cream {
+  color-scheme: light;
+  --background: var(--cream);
+  --foreground: var(--carbon);
+  --card: oklch(0.985 0.008 78);
+  --card-foreground: var(--carbon);
+  --muted: oklch(0.915 0.024 78);
+  --muted-foreground: oklch(0.38 0.035 40);
+  --accent: oklch(0.9 0.035 78);
+  --accent-foreground: var(--carbon);
+  --secondary: oklch(0.9 0.035 78);
+  --secondary-foreground: var(--carbon);
+  --destructive: oklch(0.48 0.19 25);
+  --destructive-foreground: var(--cream);
+  --border: oklch(0.8 0.045 60);
+  --input: oklch(0.52 0.06 40);
+  --ring: var(--wood);
+  background-color: var(--background);
+  color: var(--foreground);
 }
 
 @layer base {
@@ -151,8 +166,58 @@
     border-color: var(--color-border);
   }
 
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility animate-rise {
+  animation: rise 0.5s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
